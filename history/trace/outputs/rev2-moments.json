@@ -1,0 +1,56 @@
+{
+  "arithmetic": "exact rational with outward decimal rounding",
+  "even_moment_order": 18,
+  "plateau_kernel": [
+    "0.000071933981275750",
+    "0.000071933981275751"
+  ],
+  "ramp_kernel_time_mean": [
+    "0.000033224488189162",
+    "0.000033224488189163"
+  ],
+  "sync_phase_wide_rad": [
+    "3.137685134743746202",
+    "3.204361265256253798"
+  ],
+  "half_phase_wide_rad": [
+    "1.567685134743746202",
+    "1.635114865256253798"
+  ],
+  "half_phase_rad": [
+    "1.599005733052380983",
+    "1.599005733052380984"
+  ],
+  "half_reference_delta_rad": [
+    "3.085173841074824510",
+    "3.085173841074824511"
+  ],
+  "adjusted_delta_lower_rad": {
+    "wide": "2.909770269487492405",
+    "tight": "2.985173841074824510"
+  },
+  "radiation_gamma_upper": "0.000000006516698036",
+  "reference_lower": {
+    "sync_W": "1.799067954471305500",
+    "half_H": "1.799999988269943536"
+  },
+  "E_upper": {
+    "direct_H": "1.656230589874905364",
+    "transfer_W": "1.706230589874905364"
+  },
+  "remaining_separation_lower": {
+    "direct_H": "0.102899988269943536",
+    "transfer_W": "0.051967954471305500"
+  },
+  "classical_H_upper": {
+    "sync": "0.012850316702495813",
+    "half": "0.491515164379070278"
+  },
+  "A4_H_squared_lower": "1.051677643526905950",
+  "exact_inequalities_checked": [
+    "G tangents",
+    "E projection",
+    "phase disk",
+    "Gaussian threshold"
+  ]
+}

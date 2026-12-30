@@ -1,0 +1,103 @@
+PC-15022 RC1 | Expert review
+Checker verdict: no checking program for this problem
+Local scientific calculations only. Both commands ran at the root of this edition with assertions enabled.
+
+2026-12-29T21:15:50Z | Python 3.14.10
+$ python3 -I -B check.py
+Exit 0 | stderr empty | IDENTICAL to certificate.json
+Full stdout (1133 bytes, SHA-256 4aca9c8e701c32790b25daeb2105c42011d81196d5ae1000766bcb06ee414fde)
+{
+  "B1": "137253/4073003173",
+  "B2": "2153164800/10387823949447757",
+  "E2": "7274543661/189612800000000",
+  "H_lower": "163976297094688806436380768483273/91097943424040459177084406653125",
+  "W_lower": "47139115624004802671209039461615712864520867246783991135301647/26201965026861721553481782245237982864384000000000000000000000",
+  "acute_norm_squared_upper": "509/200",
+  "exp_half_lower": "79/48",
+  "gamma_upper": "118731557786930129276928/18219588684808091835416881330625",
+  "half_after_allowances": "275864844077139/94806400000000",
+  "half_distance_lower": "285345484077139/94806400000000",
+  "half_lower": "297253167917139/189612800000000",
+  "half_upper": "310038707922861/189612800000000",
+  "hold_rate": "29627/411863760",
+  "measured_gap_lower": "1361662525574688945121017700960433002155580846783991135301647/26201965026861721553481782245237982864384000000000000000000000",
+  "outer_support": "204049/2",
+  "robust_W_upper": "17071/10000",
+  "speed": "3/1600",
+  "zero_lower": "594945263917139/189612800000000",
+  "zero_pi_error": "12203719716781/189612800000000",
+  "zero_upper": "607587911716781/189612800000000"
+}
+
+2026-12-29T21:15:52Z | Python 3.14.10
+$ python3 -I -B checks/review_checks.py
+Exit 0 | stderr empty | IDENTICAL to checks/independent.json
+Full stdout (1653 bytes, SHA-256 676855d432bf953db36fac2f4e09a8c42eebc6787c25447a053ed3d684906616)
+{
+  "exact_enclosures": {
+    "hold_rate_exact": "29627/411863760",
+    "one_direction_support": [
+      "-203969/2",
+      "204049/2"
+    ],
+    "R1_sync_bracket": [
+      "3.137685134743",
+      "3.204361265257"
+    ],
+    "R1_half_bracket": [
+      "1.567685134743",
+      "1.635114865257"
+    ],
+    "half_bracket_4096_monotone_panels": [
+      "1.598998067036",
+      "1.599013399069"
+    ],
+    "half_circular_distance": [
+      "3.085158509043",
+      "3.085189173107"
+    ],
+    "R1_distance_lower": "3.009770269487",
+    "gamma_upper": "0.000000006516698035337",
+    "W_lower": "1.799067954471",
+    "H_lower": "1.799999988269",
+    "E_upper_with_errors_and_gain": "1.706230589875",
+    "W_gap_after_both_budgets_lower": "0.051967954471",
+    "H_delayed_gap_after_both_budgets_lower": "0.102899988269",
+    "nonaffine_H_squared_lower": "1.051677643508",
+    "classical_H_upper_without_self_noise": [
+      "0.012850316703",
+      "0.491521189396"
+    ]
+  },
+  "floating_diagnostics": {
+    "controls_output_order_H_W_RA_RB": {
+      "sync": [
+        2.0,
+        2.0,
+        -3.141592653589793,
+        -3.141592653589793
+      ],
+      "half": [
+        1.4142135623730951,
+        1.0,
+        1.5707963267948966,
+        1.5707963267948966
+      ],
+      "star": [
+        1.414213562373095,
+        1.414213562373095,
+        null,
+        null
+      ]
+    },
+    "four_branch_block_determinants": {
+      "-1": 0.03169695972228587,
+      "1": 0.76745584206517
+    },
+    "NPT_compressed_negative_expectation": -0.029455817807703982,
+    "G_maxima_in_16000_sample_search": [
+      0.7499929968828634,
+      0.9584075316387103
+    ]
+  }
+}

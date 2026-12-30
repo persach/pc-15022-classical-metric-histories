@@ -1,0 +1,17 @@
+{
+  "length_unit": "l0",
+  "time_unit": "l0/c",
+  "profile": "normalized exp(-1/(1-(r/b)^2)) for r<b, zero elsewhere",
+  "switch_low_to_high_coefficients": [0,0,0,10,-15,6],
+  "a0": 1, "a1": 2, "radius": "1/4", "D": 20,
+  "ramp": 1000, "hold": 100000,
+  "beta": "808282629/1851687500", "eta_min": "9/10",
+  "delay_step": 1000, "last_step": 102, "outer_null": 102025,
+  "test_delay": 50000,
+  "directed_phase_tolerance_rad": "1/25",
+  "fixed_record_phase_allowance_rad": "1/50",
+  "exceptional_probability": "1/10",
+  "contrast_transfer_allowance": "1/20",
+  "correlator_error": "1/100",
+  "edge_complex_error": "1/100"
+}

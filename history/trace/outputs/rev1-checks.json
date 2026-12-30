@@ -1,0 +1,68 @@
+{
+  "exact_enclosures": {
+    "hold_rate_exact": "29627/411863760",
+    "one_direction_support": [
+      "-203969/2",
+      "204049/2"
+    ],
+    "R1_sync_bracket": [
+      "3.137685134743",
+      "3.204361265257"
+    ],
+    "R1_half_bracket": [
+      "1.567685134743",
+      "1.635114865257"
+    ],
+    "half_bracket_4096_monotone_panels": [
+      "1.598998067036",
+      "1.599013399069"
+    ],
+    "half_circular_distance": [
+      "3.085158509043",
+      "3.085189173107"
+    ],
+    "R1_distance_lower": "3.009770269487",
+    "gamma_upper": "0.000000006516698035337",
+    "W_lower": "1.799067954471",
+    "H_lower": "1.799999988269",
+    "E_upper_with_errors_and_gain": "1.706230589875",
+    "W_gap_after_both_budgets_lower": "0.051967954471",
+    "H_delayed_gap_after_both_budgets_lower": "0.102899988269",
+    "nonaffine_H_squared_lower": "1.051677643508",
+    "classical_H_upper_without_self_noise": [
+      "0.012850316703",
+      "0.491521189396"
+    ]
+  },
+  "floating_diagnostics": {
+    "controls_output_order_H_W_RA_RB": {
+      "sync": [
+        2.0,
+        2.0,
+        -3.141592653589793,
+        -3.141592653589793
+      ],
+      "half": [
+        1.4142135623730951,
+        1.0,
+        1.5707963267948966,
+        1.5707963267948966
+      ],
+      "star": [
+        1.414213562373095,
+        1.414213562373095,
+        null,
+        null
+      ]
+    },
+    "four_branch_block_determinants": {
+      "-1": 0.03169695972228587,
+      "1": 0.76745584206517
+    },
+    "NPT_compressed_negative_expectation": -0.029455817807703982,
+    "G_maxima_in_16000_sample_search": [
+      0.7499929968828634,
+      0.9584075316387103
+    ]
+  }
+}

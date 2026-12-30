@@ -1,0 +1,67 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-15022",
+  "models": [
+    "GPT-6.3 Astra (Max)",
+    "Sol (Max)"
+  ],
+  "harness": "Codex on Linux (four sessions, model labels as reported in local exports)",
+  "started": "2026-12-29T19:14:57Z",
+  "ended": "2026-12-30T08:18:06Z",
+  "events": 835,
+  "events_with_time": 835,
+  "complete": false,
+  "omitted": [
+    "Four previously exported local Codex sessions, from the first marked task through the final answer in each. Complete is false. Earlier ChatGPT planning, the later editorial packaging of RC1.1 and this privacy task are outside these transcripts.",
+    "Visible user and assistant messages, tool calls and outputs only. Automated context, system and developer records, private model data, duplicate telemetry and other conversations are excluded. No missing dialogue was recreated.",
+    "The source files are identified by neutral names and original SHA-256 values. Native files and session directories remain private. Call IDs are pseudonyms within each session. Identifiers, personal data and sensitive fragments were masked.",
+    "The original task logger showed at most 2048 bytes per stream to the chat. The application or search service could also shorten tool output. SESSIONS.json identifies marked events by local sequence. RUNS.json links the recorded runs to event pairs and full-stream hashes, including failures. Only selected matching scientific outputs are attached. Other raw streams remain private.",
+    "R1 shortened or partly masked local event numbers: 4, 6, 9, 14, 16, 18, 20, 22, 24, 26, 28, 36, 41, 43, 45, 48, 57, 59, 61, 63, 68, 75, 77, 79, 81, 83, 85, 87, 89, 91, 98, 108, 116, 129, 130, 158, 160, 162, 164, 166, 168, 176, 179, 182, 185, 187, 206, 213, 215, 227, 229, 234. See SESSIONS.json for the global offset.",
+    "REV1 shortened or partly masked local event numbers: 3, 4, 5, 6, 8, 10, 11, 12, 13, 15, 17, 19, 23, 25, 29, 31, 33, 35, 37, 41, 43, 45, 47, 49, 51, 53, 55, 57, 61, 63, 65, 69, 72, 78, 82, 84, 86, 88, 92, 96, 98, 100, 102, 104, 106, 108, 117, 118, 121, 123, 127, 133, 141, 143, 145, 149, 154, 156, 158, 159, 161, 166, 168, 172, 174, 176, 177. See SESSIONS.json for the global offset.",
+    "RC1 shortened or partly masked local event numbers: 4, 6, 9, 20, 22, 24, 26, 28, 32, 34, 38, 44, 46, 50, 52, 57, 63, 73, 75, 77, 79, 81, 83, 91, 103, 110, 112, 114, 116, 118, 120, 122, 124, 125, 126, 128, 142, 174, 176, 187, 189, 190, 191, 193, 194, 201, 204, 206, 211, 215, 217, 232, 245, 249, 261, 287. See SESSIONS.json for the global offset.",
+    "REV2 shortened or partly masked local event numbers: 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 27, 28, 29, 30, 31, 32, 34, 35, 40, 41, 44, 45, 46, 47, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 71, 72, 73, 74, 76, 78, 80, 82, 84, 86, 88, 89, 90, 93, 94, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 110, 114, 115, 119, 120, 121, 122, 123, 124, 125, 126, 129, 130, 131, 132, 133, 134, 135, 136, 137. See SESSIONS.json for the global offset.",
+    "Additional masking covers transient tool identifiers, residual local paths, account handles, URL strings, literal inspection patterns and parts of technical context. A scanner match does not establish that a credential was present.",
+    "Long extracts from papers, prior submissions (including PC-2474 prose and code), registry entries, search results and submission instructions were withheld, as were affiliation addresses. Some responses retain only source or execution metadata. See the calls, contemporary analysis and separate numerical results.",
+    "The shortened lists include textual masks and conservative flags. The logger source listings at global 24, 281, 494 and 802 themselves contain a literal preview warning. Such a flag alone does not demonstrate loss of a run stream.",
+    "Local directory times, location or role clues, the private form body at 612 and copied submission terms are masked. The surrounding checks and the absence of consent are retained. Historical commands and links can be incomplete after filtering.",
+    "At 755 the RC1 excerpt is retained and the listings of three earlier projects are masked. Their calls and the subsequent replay comparisons remain in sequence."
+  ],
+  "removed": {
+    "email": 21,
+    "home directory": 78,
+    "start-receipt": 4,
+    "directory metadata": 81,
+    "owner": 92,
+    "session-id": 25,
+    "local-path": 106,
+    "local-metadata": 5,
+    "unique call aliases": 389,
+    "additional redaction spans": 945,
+    "local-drop": 5,
+    "local-job": 2
+  },
+  "unreadable_lines": 0,
+  "kind": "session",
+  "sources": [
+    {
+      "file": "R1.jsonl",
+      "sha256": "94454f6e3b8a88192114e49e0f85d6081f8ecb0ec56cb33e9085d4284d12ac9c",
+      "records": 771
+    },
+    {
+      "file": "REV1.jsonl",
+      "sha256": "e089a106b8b1c889101267e81d3876e9f3c4f64c4e0ca80068db51e86959dfa6",
+      "records": 625
+    },
+    {
+      "file": "RC1.jsonl",
+      "sha256": "c563643f6b383bb8eac0f9fa8b50668e4e1ba9813cece57130acf83749bf163f",
+      "records": 946
+    },
+    {
+      "file": "REV2.jsonl",
+      "sha256": "61fd981510aa637921929fd5439d22a9fe86fab5b2d1e4b2f17d80dcd2361479",
+      "records": 521
+    }
+  ]
+}
